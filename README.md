@@ -23,8 +23,9 @@ cd Data_analyst_-text-to-SQL-NLP
 python -m venv .venv
 source .venv/bin/activate  # On Windows: .venv\Scripts\activate
 pip install --upgrade pip
-pip install -r requirements.txt# Data_analyst_-text-to-SQL-NLP
-Golden Test Verification & Freeze
+pip install -r requirements.txt
+```
+## Golden Test Verification & Freeze
 Run the verification script on the frozen Golden Test before/during evaluation:
 
 ```bash
@@ -33,6 +34,8 @@ Golden Test Commit SHA (pre-training freeze): <RECORD_COMMIT_SHA_HERE>
 
 Hugging Face Model / Adapter Link: <RECORD_HF_LINK_HERE>
 
-Running the Streamlit App Locally
+## Running the Streamlit App Locally
+
 ```bash
 streamlit run app/app.py
+```
