@@ -1,0 +1,24 @@
+# Virtual environments & Python artifacts
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Environment variables & secrets
+.env
+.env.*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local data / large artifacts (uncomment if needed)
+*.db-journal
+*.sqlite3-journal
