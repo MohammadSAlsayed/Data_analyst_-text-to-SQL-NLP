@@ -33,7 +33,7 @@ python data/verify_golden_test.py
 Golden Test Commit SHA (pre-training freeze): <RECORD_COMMIT_SHA_HERE>
 
 Hugging Face Model / Adapter Link: <RECORD_HF_LINK_HERE>
-
+```
 ## Running the Streamlit App Locally
 
 ```bash
