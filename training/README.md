@@ -2,13 +2,14 @@
 
 This directory contains model fine-tuning scripts and training configurations for the **Data Analyst – Text-to-SQL** project.
 
-## Responsibilities & Scope
-- Select and load the base model suitable for Text-to-SQL generation.
-- Configure fine-tuning (LoRA / QLoRA) and training hyperparameters cleanly and reproducibly.
-- Log training metrics and validate against the frozen Golden Test split once approved.
-- Publish the fine-tuned model / adapter to Hugging Face and document the link and Model Card.
+## Script Overview
+- `training/train.py`: Fine-tunes an instruction-tuned causal language model for Text-to-SQL using **LoRA** or **4-bit QLoRA** (`--use-4bit`), supports JSON/JSONL inputs, saves adapter checkpoints, and optionally publishes directly to Hugging Face Hub (`--push-to-hub`).
 
-## Expected Artifacts
-- Training script(s) (e.g., `train.py` or structured config/script files)
-- Training run notes / hyperparameters summary
-- Hugging Face repository link recorded in the root `README.md` once published
+## Example Usage
+```bash
+python training/train.py \
+  --base-model Qwen/Qwen2.5-Coder-1.5B-Instruct \
+  --train-file data/train.jsonl \
+  --output-dir training/checkpoints/text2sql-lora \
+  --epochs 3 \
+  --use-4bit
