@@ -27,12 +27,12 @@ pip install -r requirements.txt# Data_analyst_-text-to-SQL-NLP
 Golden Test Verification & Freeze
 Run the verification script on the frozen Golden Test before/during evaluation:
 
-Bash
+```bash
 python data/verify_golden_test.py
 Golden Test Commit SHA (pre-training freeze): <RECORD_COMMIT_SHA_HERE>
 
 Hugging Face Model / Adapter Link: <RECORD_HF_LINK_HERE>
 
 Running the Streamlit App Locally
-Bash
+```bash
 streamlit run app/app.py
