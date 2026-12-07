@@ -18,7 +18,7 @@ A local Natural Language-to-SQL assistant built for the KAUST NLP Course Project
 
 ## Setup from a Clean Clone
 ```bash
-git clone [https://github.com/MohammadSAlsayed/Data_analyst_-text-to-SQL-NLP.git](https://github.com/MohammadSAlsayed/Data_analyst_-text-to-SQL-NLP.git)
+git clone https://github.com/MohammadSAlsayed/Data_analyst_-text-to-SQL-NLP.git
 cd Data_analyst_-text-to-SQL-NLP
 python -m venv .venv
 source .venv/bin/activate  # On Windows: .venv\Scripts\activate
@@ -30,10 +30,11 @@ Run the verification script on the frozen Golden Test before/during evaluation:
 
 ```bash
 python data/verify_golden_test.py
+```
 Golden Test Commit SHA (pre-training freeze): <RECORD_COMMIT_SHA_HERE>
 
 Hugging Face Model / Adapter Link: <RECORD_HF_LINK_HERE>
-```
+
 ## Running the Streamlit App Locally
 
 ```bash
