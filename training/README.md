@@ -13,6 +13,7 @@ python training/train.py \
   --output-dir training/checkpoints/text2sql-lora \
   --epochs 3 \
   --use-4bit
+```
 ## Notes
 Official benchmark evaluation must be run only against the frozen Golden Test (data/golden_test_audit_log.md).
 
