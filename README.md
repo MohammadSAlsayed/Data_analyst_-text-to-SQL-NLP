@@ -31,7 +31,7 @@ Run the verification script on the frozen Golden Test before/during evaluation:
 ```bash
 python data/verify_golden_test.py
 ```
-Golden Test Commit SHA (pre-training freeze): <RECORD_COMMIT_SHA_HERE>
+Golden Test Commit SHA (pre-training freeze): 07320ac3163b46675374a54907f706d30dd584ed
 
 Hugging Face Model / Adapter Link: <RECORD_HF_LINK_HERE>
 
