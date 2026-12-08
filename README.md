@@ -2,6 +2,7 @@
 
 A local Natural Language-to-SQL assistant built for the KAUST NLP Course Project (Topic 2: Data Analyst). Users ask questions in English over structured tables; the system generates a single `SELECT` query, validates read-only safety, executes it against SQLite databases, and displays results and charts via Streamlit.
 
+
 ## Team & Responsibilities
 - **Sultan Ghalib Almutairi (225474):** Dataset preparation & cleaning (`sql-create-context` candidates), SQLite databases, Golden Test drafting/audit, and data sources/licences documentation.
 - **Mohammad Saif Alsayed (225482):** Independent Golden Test peer review & freeze commit SHA tracking, repository structure & integration, and final submission coordination.
