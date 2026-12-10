@@ -34,7 +34,7 @@ python data/verify_golden_test.py
 ```
 Golden Test Commit SHA (pre-training freeze): 07320ac3163b46675374a54907f706d30dd584ed
 
-Hugging Face Model / Adapter Link: <RECORD_HF_LINK_HERE>
+Hugging Face Model / Adapter Link: https://huggingface.co/AliAlzubaidi/Qwen2.5-Coder-3B-Text2SQL-QLoRA
 
 ## Running the Streamlit App Locally
 
