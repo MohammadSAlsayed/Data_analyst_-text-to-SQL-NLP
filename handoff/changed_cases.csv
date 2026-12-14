@@ -1,0 +1,27 @@
+﻿index_1_based,db_id,question,transition
+1,analyst_demo,How many employees are in each department?,right_to_wrong
+2,analyst_demo,What is the total salary in each department?,right_to_wrong
+14,analyst_demo,"List employees earning more than 9000, ordered by salary from highest to lowest.",right_to_wrong
+16,analyst_demo,Who is the lowest paid employee and what is their salary?,right_to_wrong
+19,analyst_demo,"Show each employee name with their department, sorted by employee name.",right_to_wrong
+21,sales_demo,How many orders are still pending?,right_to_wrong
+22,sales_demo,"Which customers live in Riyadh, listed alphabetically?",right_to_wrong
+27,sales_demo,"Count the orders in each status, sorted by status.",right_to_wrong
+30,sales_demo,Which customers have both a completed order and a pending order?,wrong_to_right
+33,university_demo,How many students are in each major?,right_to_wrong
+36,university_demo,What is the total number of credits offered by the CS department?,wrong_to_right
+41,university_demo,Which students received at least 90 in any course?,right_to_wrong
+43,university_demo,Count students with an ungraded enrollment.,right_to_wrong
+50,university_demo,Which students have never enrolled in a Business department course?,wrong_to_right
+52,university_demo,Which students scored above 90 in a CS department course?,right_to_wrong
+53,university_demo,What is the maximum recorded grade for each course with at least one numeric grade?,right_to_wrong
+59,support_demo,How many clients are on each subscription plan?,right_to_wrong
+61,support_demo,Count support tickets by priority level.,right_to_wrong
+62,support_demo,Which tickets have not been assigned to an agent?,right_to_wrong
+69,support_demo,"How many tickets are assigned to each agent, including agents with none?",right_to_wrong
+76,support_demo,What is the number of closed tickets in each category?,right_to_wrong
+85,inventory_demo,"List products with unit prices above 500, from most expensive to cheapest.",right_to_wrong
+88,inventory_demo,What is the total inventory value based on current stock and unit price?,wrong_to_right
+90,inventory_demo,Which suppliers are located in Riyadh?,wrong_to_right
+94,inventory_demo,Which products have no movement history?,right_to_wrong
+97,inventory_demo,How many products have no reorder level set?,right_to_wrong

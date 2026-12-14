@@ -1,0 +1,35 @@
+{
+  "evaluation_set": "Golden Test",
+  "total_examples": 100,
+  "base_metrics": {
+    "total_examples": 100,
+    "execution_accuracy": 78.0,
+    "valid_sql_rate": 99.0,
+    "safe_sql_rate": 100.0
+  },
+  "adapter_metrics": {
+    "total_examples": 100,
+    "execution_accuracy": 62.0,
+    "valid_sql_rate": 99.0,
+    "safe_sql_rate": 100.0
+  },
+  "transitions": {
+    "right_to_wrong": 21,
+    "wrong_to_right": 5,
+    "right_to_right": 57,
+    "wrong_to_wrong": 17
+  },
+  "error_type_counts": {
+    "base": {
+      "correct": 78,
+      "result_mismatch": 21,
+      "execution_error_or_invalid_sql": 1
+    },
+    "adapter": {
+      "correct": 62,
+      "result_mismatch": 37,
+      "execution_error_or_invalid_sql": 1
+    }
+  },
+  "interpretation": "Base outperformed Adapter by 16 percentage points in execution accuracy on this 100-question evaluation. Both had 99% valid SQL and 100% safe SQL under the project validator."
+}
