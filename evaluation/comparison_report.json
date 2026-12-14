@@ -1,0 +1,296 @@
+{
+  "base_metrics": {
+    "total_examples": 100,
+    "execution_accuracy": 78.0,
+    "valid_sql_rate": 99.0,
+    "safe_sql_rate": 100.0
+  },
+  "adapter_metrics": {
+    "total_examples": 100,
+    "execution_accuracy": 62.0,
+    "valid_sql_rate": 99.0,
+    "safe_sql_rate": 100.0
+  },
+  "transitions": {
+    "right_to_wrong": 21,
+    "wrong_to_wrong": 17,
+    "right_to_right": 57,
+    "wrong_to_right": 5
+  },
+  "error_type_counts": {
+    "base": {
+      "correct": 78,
+      "result_mismatch": 21,
+      "execution_error_or_invalid_sql": 1
+    },
+    "adapter": {
+      "result_mismatch": 37,
+      "correct": 62,
+      "execution_error_or_invalid_sql": 1
+    }
+  },
+  "wrong_to_right_count": 5,
+  "right_to_wrong_count": 21,
+  "changed_cases": [
+    {
+      "index": 1,
+      "db_id": "analyst_demo",
+      "question": "How many employees are in each department?",
+      "transition": "right_to_wrong",
+      "base_error": null,
+      "adapter_error": null,
+      "base_safe": true,
+      "adapter_safe": true
+    },
+    {
+      "index": 2,
+      "db_id": "analyst_demo",
+      "question": "What is the total salary in each department?",
+      "transition": "right_to_wrong",
+      "base_error": null,
+      "adapter_error": null,
+      "base_safe": true,
+      "adapter_safe": true
+    },
+    {
+      "index": 14,
+      "db_id": "analyst_demo",
+      "question": "List employees earning more than 9000, ordered by salary from highest to lowest.",
+      "transition": "right_to_wrong",
+      "base_error": null,
+      "adapter_error": null,
+      "base_safe": true,
+      "adapter_safe": true
+    },
+    {
+      "index": 16,
+      "db_id": "analyst_demo",
+      "question": "Who is the lowest paid employee and what is their salary?",
+      "transition": "right_to_wrong",
+      "base_error": null,
+      "adapter_error": null,
+      "base_safe": true,
+      "adapter_safe": true
+    },
+    {
+      "index": 19,
+      "db_id": "analyst_demo",
+      "question": "Show each employee name with their department, sorted by employee name.",
+      "transition": "right_to_wrong",
+      "base_error": null,
+      "adapter_error": null,
+      "base_safe": true,
+      "adapter_safe": true
+    },
+    {
+      "index": 21,
+      "db_id": "sales_demo",
+      "question": "How many orders are still pending?",
+      "transition": "right_to_wrong",
+      "base_error": null,
+      "adapter_error": null,
+      "base_safe": true,
+      "adapter_safe": true
+    },
+    {
+      "index": 22,
+      "db_id": "sales_demo",
+      "question": "Which customers live in Riyadh, listed alphabetically?",
+      "transition": "right_to_wrong",
+      "base_error": null,
+      "adapter_error": null,
+      "base_safe": true,
+      "adapter_safe": true
+    },
+    {
+      "index": 27,
+      "db_id": "sales_demo",
+      "question": "Count the orders in each status, sorted by status.",
+      "transition": "right_to_wrong",
+      "base_error": null,
+      "adapter_error": null,
+      "base_safe": true,
+      "adapter_safe": true
+    },
+    {
+      "index": 30,
+      "db_id": "sales_demo",
+      "question": "Which customers have both a completed order and a pending order?",
+      "transition": "wrong_to_right",
+      "base_error": null,
+      "adapter_error": null,
+      "base_safe": true,
+      "adapter_safe": true
+    },
+    {
+      "index": 33,
+      "db_id": "university_demo",
+      "question": "How many students are in each major?",
+      "transition": "right_to_wrong",
+      "base_error": null,
+      "adapter_error": null,
+      "base_safe": true,
+      "adapter_safe": true
+    },
+    {
+      "index": 36,
+      "db_id": "university_demo",
+      "question": "What is the total number of credits offered by the CS department?",
+      "transition": "wrong_to_right",
+      "base_error": null,
+      "adapter_error": null,
+      "base_safe": true,
+      "adapter_safe": true
+    },
+    {
+      "index": 41,
+      "db_id": "university_demo",
+      "question": "Which students received at least 90 in any course?",
+      "transition": "right_to_wrong",
+      "base_error": null,
+      "adapter_error": null,
+      "base_safe": true,
+      "adapter_safe": true
+    },
+    {
+      "index": 43,
+      "db_id": "university_demo",
+      "question": "Count students with an ungraded enrollment.",
+      "transition": "right_to_wrong",
+      "base_error": null,
+      "adapter_error": null,
+      "base_safe": true,
+      "adapter_safe": true
+    },
+    {
+      "index": 50,
+      "db_id": "university_demo",
+      "question": "Which students have never enrolled in a Business department course?",
+      "transition": "wrong_to_right",
+      "base_error": null,
+      "adapter_error": null,
+      "base_safe": true,
+      "adapter_safe": true
+    },
+    {
+      "index": 52,
+      "db_id": "university_demo",
+      "question": "Which students scored above 90 in a CS department course?",
+      "transition": "right_to_wrong",
+      "base_error": null,
+      "adapter_error": null,
+      "base_safe": true,
+      "adapter_safe": true
+    },
+    {
+      "index": 53,
+      "db_id": "university_demo",
+      "question": "What is the maximum recorded grade for each course with at least one numeric grade?",
+      "transition": "right_to_wrong",
+      "base_error": null,
+      "adapter_error": "no such column: study_year",
+      "base_safe": true,
+      "adapter_safe": true
+    },
+    {
+      "index": 59,
+      "db_id": "support_demo",
+      "question": "How many clients are on each subscription plan?",
+      "transition": "right_to_wrong",
+      "base_error": null,
+      "adapter_error": null,
+      "base_safe": true,
+      "adapter_safe": true
+    },
+    {
+      "index": 61,
+      "db_id": "support_demo",
+      "question": "Count support tickets by priority level.",
+      "transition": "right_to_wrong",
+      "base_error": null,
+      "adapter_error": null,
+      "base_safe": true,
+      "adapter_safe": true
+    },
+    {
+      "index": 62,
+      "db_id": "support_demo",
+      "question": "Which tickets have not been assigned to an agent?",
+      "transition": "right_to_wrong",
+      "base_error": null,
+      "adapter_error": null,
+      "base_safe": true,
+      "adapter_safe": true
+    },
+    {
+      "index": 69,
+      "db_id": "support_demo",
+      "question": "How many tickets are assigned to each agent, including agents with none?",
+      "transition": "right_to_wrong",
+      "base_error": null,
+      "adapter_error": null,
+      "base_safe": true,
+      "adapter_safe": true
+    },
+    {
+      "index": 76,
+      "db_id": "support_demo",
+      "question": "What is the number of closed tickets in each category?",
+      "transition": "right_to_wrong",
+      "base_error": null,
+      "adapter_error": null,
+      "base_safe": true,
+      "adapter_safe": true
+    },
+    {
+      "index": 85,
+      "db_id": "inventory_demo",
+      "question": "List products with unit prices above 500, from most expensive to cheapest.",
+      "transition": "right_to_wrong",
+      "base_error": null,
+      "adapter_error": null,
+      "base_safe": true,
+      "adapter_safe": true
+    },
+    {
+      "index": 88,
+      "db_id": "inventory_demo",
+      "question": "What is the total inventory value based on current stock and unit price?",
+      "transition": "wrong_to_right",
+      "base_error": "no such column: T2.unit_price",
+      "adapter_error": null,
+      "base_safe": true,
+      "adapter_safe": true
+    },
+    {
+      "index": 90,
+      "db_id": "inventory_demo",
+      "question": "Which suppliers are located in Riyadh?",
+      "transition": "wrong_to_right",
+      "base_error": null,
+      "adapter_error": null,
+      "base_safe": true,
+      "adapter_safe": true
+    },
+    {
+      "index": 94,
+      "db_id": "inventory_demo",
+      "question": "Which products have no movement history?",
+      "transition": "right_to_wrong",
+      "base_error": null,
+      "adapter_error": null,
+      "base_safe": true,
+      "adapter_safe": true
+    },
+    {
+      "index": 97,
+      "db_id": "inventory_demo",
+      "question": "How many products have no reorder level set?",
+      "transition": "right_to_wrong",
+      "base_error": null,
+      "adapter_error": null,
+      "base_safe": true,
+      "adapter_safe": true
+    }
+  ]
+}
