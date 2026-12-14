@@ -61,6 +61,9 @@ def run_security_test_suite() -> bool:
         ("INSERT INTO orders VALUES (1, 100);", False),
         ("UPDATE employees SET salary = 999999;", False),
         ("PRAGMA table_info(users);", False),
+        ("SELECT 1 AS update_count", True),
+        ("SELECT CASE WHEN 2 > 1 THEN 'yes' ELSE 'no' END", True),
+        ("SELECT name FROM users WHERE active = 1", True),
     ]
 
     all_passed = True

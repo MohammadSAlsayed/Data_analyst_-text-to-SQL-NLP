@@ -3,6 +3,7 @@ import json
 import sqlite3
 from pathlib import Path
 from typing import Any, List, Tuple
+from collections import Counter
 
 from evaluation.security_checks import validate_read_only_sql
 
@@ -60,8 +61,9 @@ def execute_readonly(db_path: Path, sql: str) -> Tuple[bool, List[Tuple[Any, ...
         return False, [], str(exc)
 
 
-def normalize_result(rows: List[Tuple[Any, ...]]) -> set:
-    return {tuple(r) for r in rows}
+def normalize_result(rows: List[Tuple[Any, ...]]) -> Counter:
+    # Ignore row order while preserving duplicate-row counts.
+    return Counter(tuple(r) for r in rows)
 
 
 def evaluate_predictions(eval_path: Path, db_dir: Path, output_path: Path) -> None:
