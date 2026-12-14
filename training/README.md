@@ -8,7 +8,7 @@ This directory contains model fine-tuning scripts and training configurations fo
 ## Example Usage
 ```bash
 python training/train.py \
-  --base-model Qwen/Qwen2.5-Coder-1.5B-Instruct \
+  --base-model Qwen/Qwen2.5-Coder-3B-Instruct \
   --train-file data/train.jsonl \
   --output-dir training/checkpoints/text2sql-lora \
   --epochs 3 \
@@ -18,3 +18,9 @@ python training/train.py \
 Official benchmark evaluation must be run only against the frozen Golden Test (data/golden_test_audit_log.md).
 
 Once published on Hugging Face, record the model repository link and Model Card details in the root README.md.
+
+The `NLP_Ali-2.ipynb` notebook used for the published 3B adapter should be
+added to this directory, or its training configuration and exact dataset split
+should be documented here. This script's 3B/ChatML defaults are the
+reproducible fallback; they do not prove that a missing notebook produced the
+currently published adapter.

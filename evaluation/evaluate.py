@@ -80,7 +80,18 @@ def evaluate_predictions(eval_path: Path, db_dir: Path, output_path: Path) -> No
         gold_sql = str(item.get("gold_sql", "")).strip()
         pred_sql = str(item.get("pred_sql", "")).strip()
 
-        db_path = find_db_path(db_dir, db_id)
+        try:
+            db_path = find_db_path(db_dir, db_id)
+        except FileNotFoundError as exc:
+            details.append({
+                "index": idx,
+                "db_id": db_id,
+                "question": question,
+                "status": "GOLD_ERROR",
+                "error": str(exc),
+            })
+            continue
+
         gold_ok, gold_rows, gold_err = execute_readonly(db_path, gold_sql)
         if not gold_ok:
             details.append({
@@ -140,6 +151,14 @@ def main() -> None:
     parser.add_argument("--db-dir", type=Path, default=Path("data/databases"), help="Directory containing SQLite databases")
     parser.add_argument("--output", type=Path, default=Path("results/evaluation_report.json"), help="Output evaluation report JSON")
     args = parser.parse_args()
+
+    if not args.input.exists():
+        parser.error(
+            f"Prediction file not found: {args.input}. "
+            "Generate it first with evaluation/generate_predictions.py."
+        )
+    if not args.db_dir.exists():
+        parser.error(f"Database directory not found: {args.db_dir}")
 
     evaluate_predictions(args.input, args.db_dir, args.output)
 

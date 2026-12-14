@@ -39,17 +39,29 @@ def load_jsonl_or_json(path: Path) -> List[Dict]:
     raise ValueError(f"Unsupported file format: {path.suffix}")
 
 
-def format_prompt(example: Dict) -> str:
+def format_prompt(example: Dict, tokenizer=None) -> str:
     schema = str(example.get("schema", "")).strip()
     question = str(example.get("question", "")).strip()
-    prompt = (
+    user_content = f"Database Schema:\n{schema}\n\nQuestion:\n{question}" if schema else question
+    messages = [
+        {
+            "role": "system",
+            "content": (
+                "You are an expert SQL data analyst. Convert the natural language "
+                "question into an accurate SQLite query using the given schema. "
+                "Return ONLY the SQL query without markdown or explanation."
+            ),
+        },
+        {"role": "user", "content": user_content},
+    ]
+    if tokenizer is not None and hasattr(tokenizer, "apply_chat_template"):
+        return tokenizer.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)
+    return (
         "### Instruction:\n"
         "Convert the natural language question into a valid read-only SQLite SELECT query.\n\n"
+        f"### Database Schema:\n{schema}\n\n"
+        f"### Question:\n{question}\n\n### SQL:\n"
     )
-    if schema:
-        prompt += f"### Database Schema:\n{schema}\n\n"
-    prompt += f"### Question:\n{question}\n\n### SQL:\n"
-    return prompt
 
 
 def build_tokenized_dataset(
@@ -59,7 +71,7 @@ def build_tokenized_dataset(
 ) -> Dataset:
     processed = []
     for item in records:
-        prompt = format_prompt(item)
+        prompt = format_prompt(item, tokenizer)
         target_sql = str(item.get("sql", item.get("gold_sql", ""))).strip()
         if not target_sql:
             continue
@@ -93,7 +105,7 @@ def build_tokenized_dataset(
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Fine-tune a Text-to-SQL model with LoRA/QLoRA.")
-    parser.add_argument("--base-model", type=str, default="Qwen/Qwen2.5-Coder-1.5B-Instruct", help="Base Hugging Face model ID")
+    parser.add_argument("--base-model", type=str, default="Qwen/Qwen2.5-Coder-3B-Instruct", help="Base Hugging Face model ID")
     parser.add_argument("--train-file", type=Path, default=Path("data/train.jsonl"), help="Path to training JSON/JSONL file")
     parser.add_argument("--val-file", type=Path, default=None, help="Optional validation JSON/JSONL file")
     parser.add_argument("--output-dir", type=Path, default=Path("training/checkpoints/text2sql-lora"), help="Output directory for adapter/checkpoints")

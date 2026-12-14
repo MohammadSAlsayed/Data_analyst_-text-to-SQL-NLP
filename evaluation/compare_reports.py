@@ -13,6 +13,11 @@ def main():
     ap.add_argument("--adapter", default="results/evaluation_adapter.json")
     ap.add_argument("--output", default="results/comparison_report.json")
     args=ap.parse_args()
+    for path in (args.base, args.adapter):
+        if not Path(path).exists():
+            raise FileNotFoundError(
+                f"Evaluation report not found: {path}. Run evaluation/evaluate.py first."
+            )
     b=load(args.base); a=load(args.adapter)
     bd={x["index"]:x for x in b.get("details",[])}
     ad={x["index"]:x for x in a.get("details",[])}

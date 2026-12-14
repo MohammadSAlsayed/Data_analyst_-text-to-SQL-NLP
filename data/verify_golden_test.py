@@ -1,8 +1,15 @@
 import argparse
 import json
 import sqlite3
+import sys
 from pathlib import Path
 import pandas as pd
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+
+from evaluation.security_checks import validate_read_only_sql
 
 
 def load_records(input_path: Path):
@@ -37,11 +44,8 @@ def load_records(input_path: Path):
 
 
 def is_read_only_sql(sql: str) -> bool:
-    normalized = sql.strip().lower()
-    if not normalized:
-        return False
-    forbidden = ("insert ", "update ", "delete ", "drop ", "alter ", "create ", "attach ", "pragma ")
-    return not any(normalized.startswith(cmd) or f";{cmd}" in normalized for cmd in forbidden)
+    is_safe, _ = validate_read_only_sql(sql)
+    return is_safe
 
 
 def find_db_path(db_dir: Path, db_id: str) -> Path:
