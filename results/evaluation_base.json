@@ -1,0 +1,1008 @@
+{
+  "total_examples": 100,
+  "execution_accuracy": 78.0,
+  "valid_sql_rate": 99.0,
+  "safe_sql_rate": 100.0,
+  "details": [
+    {
+      "index": 1,
+      "db_id": "analyst_demo",
+      "question": "How many employees are in each department?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 2,
+      "db_id": "analyst_demo",
+      "question": "What is the total salary in each department?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 3,
+      "db_id": "analyst_demo",
+      "question": "Who is the highest paid employee?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": false,
+      "error": null
+    },
+    {
+      "index": 4,
+      "db_id": "analyst_demo",
+      "question": "What is the average salary in HR?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 5,
+      "db_id": "analyst_demo",
+      "question": "Which departments have at least 2 employees?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 6,
+      "db_id": "sales_demo",
+      "question": "How many completed orders are there?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 7,
+      "db_id": "sales_demo",
+      "question": "What is the total amount of completed orders?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 8,
+      "db_id": "sales_demo",
+      "question": "Which customer has the highest total completed order amount?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": false,
+      "error": null
+    },
+    {
+      "index": 9,
+      "db_id": "sales_demo",
+      "question": "How many customers live in Riyadh?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 10,
+      "db_id": "sales_demo",
+      "question": "Which customers have no orders?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 11,
+      "db_id": "analyst_demo",
+      "question": "How many employees are recorded in total?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 12,
+      "db_id": "analyst_demo",
+      "question": "List all department names in alphabetical order.",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 13,
+      "db_id": "analyst_demo",
+      "question": "What is the highest employee salary in the IT department?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 14,
+      "db_id": "analyst_demo",
+      "question": "List employees earning more than 9000, ordered by salary from highest to lowest.",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 15,
+      "db_id": "analyst_demo",
+      "question": "How many employees earn at least 10000?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 16,
+      "db_id": "analyst_demo",
+      "question": "Who is the lowest paid employee and what is their salary?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 17,
+      "db_id": "analyst_demo",
+      "question": "What is the average salary across all employees?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 18,
+      "db_id": "analyst_demo",
+      "question": "What is the difference between the highest and lowest salary?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 19,
+      "db_id": "analyst_demo",
+      "question": "Show each employee name with their department, sorted by employee name.",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 20,
+      "db_id": "analyst_demo",
+      "question": "Which departments have an average employee salary greater than 10000?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 21,
+      "db_id": "sales_demo",
+      "question": "How many orders are still pending?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 22,
+      "db_id": "sales_demo",
+      "question": "Which customers live in Riyadh, listed alphabetically?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 23,
+      "db_id": "sales_demo",
+      "question": "What is the total value of all orders, regardless of status?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 24,
+      "db_id": "sales_demo",
+      "question": "List distinct customers with at least one completed order alphabetically.",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 25,
+      "db_id": "sales_demo",
+      "question": "What is the average value of completed orders?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 26,
+      "db_id": "sales_demo",
+      "question": "List the IDs of orders with an amount greater than 100, from largest to smallest amount.",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 27,
+      "db_id": "sales_demo",
+      "question": "Count the orders in each status, sorted by status.",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 28,
+      "db_id": "sales_demo",
+      "question": "What is the total order value by customer city, excluding cities with no orders?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 29,
+      "db_id": "sales_demo",
+      "question": "Which customers have placed more than one order?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 30,
+      "db_id": "sales_demo",
+      "question": "Which customers have both a completed order and a pending order?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": false,
+      "error": null
+    },
+    {
+      "index": 31,
+      "db_id": "university_demo",
+      "question": "How many students are registered in the university?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 32,
+      "db_id": "university_demo",
+      "question": "List student names and majors in alphabetical order by name.",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 33,
+      "db_id": "university_demo",
+      "question": "How many students are in each major?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 34,
+      "db_id": "university_demo",
+      "question": "Which students come from Riyadh?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 35,
+      "db_id": "university_demo",
+      "question": "What is the average study year for Computer Science students?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": false,
+      "error": null
+    },
+    {
+      "index": 36,
+      "db_id": "university_demo",
+      "question": "What is the total number of credits offered by the CS department?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": false,
+      "error": null
+    },
+    {
+      "index": 37,
+      "db_id": "university_demo",
+      "question": "Which courses are worth at least four credits?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 38,
+      "db_id": "university_demo",
+      "question": "How many enrollments are recorded for Fall2026?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 39,
+      "db_id": "university_demo",
+      "question": "Which students enrolled in the Python course in Fall2026?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 40,
+      "db_id": "university_demo",
+      "question": "What is the average numeric grade in Databases for Fall2026?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 41,
+      "db_id": "university_demo",
+      "question": "Which students received at least 90 in any course?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 42,
+      "db_id": "university_demo",
+      "question": "Which courses have no enrollment records?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 43,
+      "db_id": "university_demo",
+      "question": "Count students with an ungraded enrollment.",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 44,
+      "db_id": "university_demo",
+      "question": "Which students have taken three or more course enrollments?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 45,
+      "db_id": "university_demo",
+      "question": "Which student has the highest recorded course grade?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": false,
+      "error": null
+    },
+    {
+      "index": 46,
+      "db_id": "university_demo",
+      "question": "How many distinct courses were taken in Spring2026?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 47,
+      "db_id": "university_demo",
+      "question": "Which departments offer more than one course?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 48,
+      "db_id": "university_demo",
+      "question": "What is the average recorded grade for each course, excluding ungraded results?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": false,
+      "error": null
+    },
+    {
+      "index": 49,
+      "db_id": "university_demo",
+      "question": "Show the student and title for every enrollment without a grade.",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 50,
+      "db_id": "university_demo",
+      "question": "Which students have never enrolled in a Business department course?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": false,
+      "error": null
+    },
+    {
+      "index": 51,
+      "db_id": "university_demo",
+      "question": "Count Fall2026 enrollments for each course, including courses with zero enrollments.",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 52,
+      "db_id": "university_demo",
+      "question": "Which students scored above 90 in a CS department course?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 53,
+      "db_id": "university_demo",
+      "question": "What is the maximum recorded grade for each course with at least one numeric grade?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 54,
+      "db_id": "university_demo",
+      "question": "Which majors have at least three students?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 55,
+      "db_id": "university_demo",
+      "question": "List students and the number of their course enrollments, including students with none.",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 56,
+      "db_id": "support_demo",
+      "question": "How many support tickets are recorded?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 57,
+      "db_id": "support_demo",
+      "question": "How many tickets are currently open?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": false,
+      "error": null
+    },
+    {
+      "index": 58,
+      "db_id": "support_demo",
+      "question": "List all agent names alphabetically.",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 59,
+      "db_id": "support_demo",
+      "question": "How many clients are on each subscription plan?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 60,
+      "db_id": "support_demo",
+      "question": "Which clients are located in Riyadh?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 61,
+      "db_id": "support_demo",
+      "question": "Count support tickets by priority level.",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 62,
+      "db_id": "support_demo",
+      "question": "Which tickets have not been assigned to an agent?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 63,
+      "db_id": "support_demo",
+      "question": "What is the average customer satisfaction score?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 64,
+      "db_id": "support_demo",
+      "question": "Which agents belong to the Technical team?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 65,
+      "db_id": "support_demo",
+      "question": "Which agents have handled at least two tickets?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 66,
+      "db_id": "support_demo",
+      "question": "How many tickets were opened on or after November 8, 2026?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 67,
+      "db_id": "support_demo",
+      "question": "List the ticket IDs for urgent priority, sorted ascending.",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 68,
+      "db_id": "support_demo",
+      "question": "Which clients have not created any support ticket?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 69,
+      "db_id": "support_demo",
+      "question": "How many tickets are assigned to each agent, including agents with none?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 70,
+      "db_id": "support_demo",
+      "question": "Which ticket categories have more than three tickets?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 71,
+      "db_id": "support_demo",
+      "question": "What is the average satisfaction score by agent for rated tickets?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": false,
+      "error": null
+    },
+    {
+      "index": 72,
+      "db_id": "support_demo",
+      "question": "List client names with at least one open ticket.",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": false,
+      "error": null
+    },
+    {
+      "index": 73,
+      "db_id": "support_demo",
+      "question": "Which agent(s) closed the most tickets? Include all tied agents.",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": false,
+      "error": null
+    },
+    {
+      "index": 74,
+      "db_id": "support_demo",
+      "question": "How many closed tickets have a rating of at least four?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 75,
+      "db_id": "support_demo",
+      "question": "Which clients have filed two or more tickets?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 76,
+      "db_id": "support_demo",
+      "question": "What is the number of closed tickets in each category?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 77,
+      "db_id": "support_demo",
+      "question": "Which unresolved tickets have high or urgent priority?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": false,
+      "error": null
+    },
+    {
+      "index": 78,
+      "db_id": "support_demo",
+      "question": "Find agents without any rated tickets.",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 79,
+      "db_id": "support_demo",
+      "question": "What is the maximum satisfaction rating by agent for agents with ratings?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": false,
+      "error": null
+    },
+    {
+      "index": 80,
+      "db_id": "support_demo",
+      "question": "How many tickets were submitted by Premium clients?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 81,
+      "db_id": "inventory_demo",
+      "question": "How many products are in the inventory catalog?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 82,
+      "db_id": "inventory_demo",
+      "question": "List all product names alphabetically.",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 83,
+      "db_id": "inventory_demo",
+      "question": "Which products currently have zero stock?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 84,
+      "db_id": "inventory_demo",
+      "question": "What is the total number of stocked units across all products?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 85,
+      "db_id": "inventory_demo",
+      "question": "List products with unit prices above 500, from most expensive to cheapest.",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 86,
+      "db_id": "inventory_demo",
+      "question": "What is the average product price in the Electronics category?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 87,
+      "db_id": "inventory_demo",
+      "question": "Which products have stock below their defined reorder level?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 88,
+      "db_id": "inventory_demo",
+      "question": "What is the total inventory value based on current stock and unit price?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": false,
+      "execution_match": false,
+      "error": "no such column: T2.unit_price"
+    },
+    {
+      "index": 89,
+      "db_id": "inventory_demo",
+      "question": "How many products belong to each category, including empty categories?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 90,
+      "db_id": "inventory_demo",
+      "question": "Which suppliers are located in Riyadh?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": false,
+      "error": null
+    },
+    {
+      "index": 91,
+      "db_id": "inventory_demo",
+      "question": "Which supplier provides the greatest number of distinct products?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": false,
+      "error": null
+    },
+    {
+      "index": 92,
+      "db_id": "inventory_demo",
+      "question": "How many outbound stock movements took place?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": false,
+      "error": null
+    },
+    {
+      "index": 93,
+      "db_id": "inventory_demo",
+      "question": "How many units were moved out for each product with outbound movements?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": false,
+      "error": null
+    },
+    {
+      "index": 94,
+      "db_id": "inventory_demo",
+      "question": "Which products have no movement history?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 95,
+      "db_id": "inventory_demo",
+      "question": "What is the largest single movement quantity?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 96,
+      "db_id": "inventory_demo",
+      "question": "List products supplied by Bright Trade.",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 97,
+      "db_id": "inventory_demo",
+      "question": "How many products have no reorder level set?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": true,
+      "error": null
+    },
+    {
+      "index": 98,
+      "db_id": "inventory_demo",
+      "question": "Which product categories have a total stock less than 20 units?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": false,
+      "error": null
+    },
+    {
+      "index": 99,
+      "db_id": "inventory_demo",
+      "question": "Count inbound stock movements occurring on or after November 10, 2026.",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": false,
+      "error": null
+    },
+    {
+      "index": 100,
+      "db_id": "inventory_demo",
+      "question": "What is the cheapest product in each category?",
+      "is_safe": true,
+      "safety_reason": "OK",
+      "is_executable": true,
+      "execution_match": false,
+      "error": null
+    }
+  ]
+}
