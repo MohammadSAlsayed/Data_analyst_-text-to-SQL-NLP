@@ -84,8 +84,7 @@ def get_database_schema(db_path: Path) -> Dict[str, List[Tuple[str, str]]]:
         cur.execute("SELECT name FROM sqlite_master WHERE type='table' AND name NOT LIKE 'sqlite_%';")
         tables = [row[0] for row in cur.fetchall()]
         for table in tables:
-            escaped_table = table.replace('"', '""')
-            cur.execute(f'PRAGMA table_info("{escaped_table}");')
+            cur.execute(f"PRAGMA table_info('{table}');")
             cols = [(row[1], row[2]) for row in cur.fetchall()]
             schema[table] = cols
     finally:
